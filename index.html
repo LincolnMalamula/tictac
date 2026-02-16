@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>advanced tic tac toe · minimax</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+  <main class="game-container">
+    <h1>✧ ADVANCED TIC TAC TOE ✧</h1>
+
+    <!-- scoreboard + theme toggle -->
+    <div class="header-row">
+      <div class="scoreboard">
+        <div class="score-card">X <span id="scoreX">0</span></div>
+        <div class="score-card">draws <span id="scoreDraw">0</span></div>
+        <div class="score-card">O <span id="scoreO">0</span></div>
+      </div>
+      <button id="themeToggle" class="theme-btn" aria-label="dark/light mode">🌓</button>
+    </div>
+
+    <!-- mode toggles & restart -->
+    <div class="mode-bar">
+      <button id="modePVP" class="mode-btn active">👥 player vs player</button>
+      <button id="modePVAI" class="mode-btn">🤖 player vs AI</button>
+      <button id="restartBtn" class="restart-btn">↻ new game</button>
+    </div>
+
+    <!-- turn indicator -->
+    <div id="turnIndicator" class="turn-indicator">player X's turn</div>
+
+    <!-- game board 3x3 -->
+    <div class="board" id="board">
+      <!-- 9 cells will be injected via js, but static fallback is fine -->
+    </div>
+
+    <!-- small info -->
+    <p class="footer-note">winning line glows · scores saved</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
